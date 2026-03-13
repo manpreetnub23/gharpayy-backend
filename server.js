@@ -18,7 +18,7 @@ app.use(cors());
 app.use(express.json());
 
 app.get("/", (req, res) => {
-	res.send("Healthy Server...");
+	res.send("Ec2 server is runnning babyy...");
 });
 app.use("/api/leads", leadRoutes);
 app.use("/api/visits", visitRoutes);
